@@ -1,0 +1,5 @@
+Model,Train Accuracy,Test Accuracy,Precision,Recall,F1-score,ROC-AUC
+Baseline (majority),0.7346,0.7346,0.0,0.0,0.0,0.5
+Logistic Regression,0.7503,0.7395,0.506,0.7834,0.6149,0.8411
+Decision Tree,0.754,0.7559,0.5266,0.7941,0.6333,0.8362
+Random Forest,0.787,0.7615,0.5345,0.7861,0.6364,0.8456
